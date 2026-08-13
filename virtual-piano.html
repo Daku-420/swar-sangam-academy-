@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Virtual Piano & Harmonium Synthesizer | Swar Sangam Academy</title>
+  <meta name="description" content="Play the online Web Audio Virtual Piano & Harmonium Synthesizer with Grand Piano, Harmonium, Tanpura, and Guitar sound presets at Swar Sangam Academy.">
+  <meta name="keywords" content="Virtual Piano Online, Virtual Harmonium Online, Indian Classical Tanpura Synth, Online Keyboard Practice">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://swarsangam.in/virtual-piano.html">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://swarsangam.in/virtual-piano.html">
+  <meta property="og:title" content="Interactive Virtual Piano & Harmonium | Swar Sangam Academy">
+  <meta property="og:description" content="Play our interactive Web Audio synthesizer with Grand Piano, Harmonium, Tanpura, and Guitar presets. Practice music scales online!">
+  <meta property="og:image" content="https://swarsangam.in/336916346_5956711281092510_9211279966406417424_n.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Virtual Piano & Harmonium | Swar Sangam Academy">
+  <meta name="twitter:description" content="Interactive online piano and harmonium synthesizer for music students.">
+  <meta name="twitter:image" content="https://swarsangam.in/336916346_5956711281092510_9211279966406417424_n.jpg">
+
+  <!-- Resource Preconnect -->
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+
+  <link rel="icon" type="image/jpeg" href="336916346_5956711281092510_9211279966406417424_n.jpg">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "Swar Sangam Virtual Piano & Harmonium",
+    "url": "https://swarsangam.in/virtual-piano.html",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "All modern web browsers",
+    "description": "Interactive Web Audio Virtual Instrument supporting Grand Piano, Harmonium, Tanpura drone, and Acoustic Guitar.",
+    "author": {
+      "@type": "School",
+      "name": "Swar Sangam Academy",
+      "sameAs": "https://swarsangam.in"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="app-container">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header">
+      <div class="container nav-wrapper">
+        <a href="index.html" class="brand-logo">
+          <img src="336916346_5956711281092510_9211279966406417424_n.jpg" alt="Swar Sangam Academy Logo" class="logo-img">
+          <div class="brand-text-container">
+            <h1 class="brand-name">SWAR SANGAM <span>ACADEMY</span></h1>
+            <span class="brand-tagline">Haridwar • Estd. 1999</span>
+          </div>
+        </a>
+
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="virtual-piano.html" class="nav-link active">Virtual Piano</a></li>
+          <li><a href="faculty.html" class="nav-link">Faculty</a></li>
+          <li><a href="courses.html" class="nav-link">Courses</a></li>
+          <li><a href="affiliation.html" class="nav-link">Affiliation</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us & FAQ</a></li>
+        </ul>
+
+        <a href="contact.html" class="btn btn-primary btn-piano">
+          <i class="fas fa-music"></i> Enroll Now
+        </a>
+
+        <button class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle Navigation Menu">
+          <i class="fas fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- PAGE HEADER BANNER -->
+    <section class="page-header-banner">
+      <div class="container">
+        <h1>VIRTUAL PIANO & <span class="text-gold">SYNTHESIZER</span></h1>
+        <div class="breadcrumb-trail">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right" style="font-size:0.75rem;"></i>
+          <span>Virtual Piano</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE VIRTUAL PIANO SYNTHESIZER SECTION -->
+    <section class="piano-synth-section section-padding" id="synth">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-badge"><i class="fas fa-music"></i> Interactive Experience</span>
+          <h2 class="section-title">PLAY OUR <span class="text-gold">VIRTUAL SYNTHESIZER</span></h2>
+          <p class="section-subtitle">Click the piano keys below or press keyboard keys (A to K) to play notes in real time. Switch between Piano, Harmonium, Tanpura, and Acoustic Guitar sounds!</p>
+        </div>
+
+        <div class="synth-box">
+          <div class="synth-controls">
+            <div class="synth-title-group">
+              <h3><i class="fas fa-sliders-h text-gold"></i> Web Audio Synth Keyboard</h3>
+              <p>Hindustani Swara Notation (Sa, Re, Ga, Ma, Pa, Dha, Ni) & Western Scale</p>
+            </div>
+
+            <div class="synth-options">
+              <label for="synthPresetSelect" style="font-size: 0.85rem; font-weight: 700; color: var(--text-muted);">INSTRUMENT TONE:</label>
+              <select id="synthPresetSelect" class="preset-selector">
+                <option value="piano">🎹 Grand Piano</option>
+                <option value="harmonium">🪗 Classical Harmonium</option>
+                <option value="tanpura">🪕 Tanpura Drone</option>
+                <option value="guitar">🎸 Acoustic Guitar</option>
+              </select>
+              <button id="recordMelodyBtn" class="btn btn-secondary btn-sm" style="padding: 8px 16px; font-size: 0.8rem;" title="Record played melody">
+                <i class="fas fa-circle" style="color: #FF4D4D;"></i> Record Melody
+              </button>
+              <button id="playMelodyBtn" class="btn btn-secondary btn-sm" style="padding: 8px 16px; font-size: 0.8rem;" disabled title="Play recorded melody">
+                <i class="fas fa-play text-gold"></i> Playback
+              </button>
+            </div>
+          </div>
+
+          <!-- Piano Keys Motif Container -->
+          <div class="piano-keys-wrapper" id="pianoWrapper">
+            <!-- C4 -->
+            <div class="piano-key white-key" data-note="C4">
+              <span class="key-label">C4 / Sa</span>
+              <span class="key-bind">[A]</span>
+            </div>
+            <!-- C#4 -->
+            <div class="piano-key black-key" data-note="C#4">
+              <span class="key-label">C# / Re♭</span>
+              <span class="key-bind">[W]</span>
+            </div>
+            <!-- D4 -->
+            <div class="piano-key white-key" data-note="D4">
+              <span class="key-label">D4 / Re</span>
+              <span class="key-bind">[S]</span>
+            </div>
+            <!-- D#4 -->
+            <div class="piano-key black-key" data-note="D#4">
+              <span class="key-label">D# / Ga♭</span>
+              <span class="key-bind">[E]</span>
+            </div>
+            <!-- E4 -->
+            <div class="piano-key white-key" data-note="E4">
+              <span class="key-label">E4 / Ga</span>
+              <span class="key-bind">[D]</span>
+            </div>
+            <!-- F4 -->
+            <div class="piano-key white-key" data-note="F4">
+              <span class="key-label">F4 / Ma</span>
+              <span class="key-bind">[F]</span>
+            </div>
+            <!-- F#4 -->
+            <div class="piano-key black-key" data-note="F#4">
+              <span class="key-label">F# / Ma'</span>
+              <span class="key-bind">[T]</span>
+            </div>
+            <!-- G4 -->
+            <div class="piano-key white-key" data-note="G4">
+              <span class="key-label">G4 / Pa</span>
+              <span class="key-bind">[G]</span>
+            </div>
+            <!-- G#4 -->
+            <div class="piano-key black-key" data-note="G#4">
+              <span class="key-label">G# / Dha♭</span>
+              <span class="key-bind">[Y]</span>
+            </div>
+            <!-- A4 -->
+            <div class="piano-key white-key" data-note="A4">
+              <span class="key-label">A4 / Dha</span>
+              <span class="key-bind">[H]</span>
+            </div>
+            <!-- A#4 -->
+            <div class="piano-key black-key" data-note="A#4">
+              <span class="key-label">A# / Ni♭</span>
+              <span class="key-bind">[U]</span>
+            </div>
+            <!-- B4 -->
+            <div class="piano-key white-key" data-note="B4">
+              <span class="key-label">B4 / Ni</span>
+              <span class="key-bind">[J]</span>
+            </div>
+            <!-- C5 -->
+            <div class="piano-key white-key" data-note="C5">
+              <span class="key-label">C5 / Sa'</span>
+              <span class="key-bind">[K]</span>
+            </div>
+          </div>
+
+          <div class="synth-display-bar">
+            <div class="note-played-badge" id="activeNoteBadge">
+              <i class="fas fa-music"></i> Click keys or press A, S, D, F, G, H, J, K on your keyboard to play!
+            </div>
+            <span style="font-size: 0.8rem; color: var(--text-muted);">Web Audio API Engine Active</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <a href="index.html" class="brand-logo">
+              <img src="336916346_5956711281092510_9211279966406417424_n.jpg" alt="Swar Sangam Academy" class="logo-img">
+              <div class="brand-text-container">
+                <h1 class="brand-name">SWAR SANGAM <span>ACADEMY</span></h1>
+                <span class="brand-tagline">HARIDWAR • ESTD. 1999</span>
+              </div>
+            </a>
+            <p>Empowering musicians and vocalists through structured Hindustani Classical training and accredited examination degrees.</p>
+            <div class="social-icon-row">
+              <a href="https://www.youtube.com/@KrishnaPriyaKaruna" target="_blank" class="social-btn" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+              <a href="https://www.facebook.com/KrishnaPriyaKaruna/" target="_blank" class="social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+              <a href="contact.html" class="social-btn" aria-label="Phone"><i class="fas fa-phone"></i></a>
+            </div>
+          </div>
+
+          <div class="footer-column">
+            <h4>Quick Links</h4>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="virtual-piano.html">Virtual Piano</a></li>
+              <li><a href="faculty.html">Faculty</a></li>
+              <li><a href="courses.html">Courses</a></li>
+              <li><a href="affiliation.html">Affiliation</a></li>
+              <li><a href="contact.html">Contact Us & FAQ</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Our Courses</h4>
+            <ul class="footer-links">
+              <li><a href="courses.html">Classical Vocals</a></li>
+              <li><a href="courses.html">Harmonium Masterclass</a></li>
+              <li><a href="courses.html">Keyboard & Piano</a></li>
+              <li><a href="courses.html">Acoustic Guitar</a></li>
+              <li><a href="courses.html">Tabla & Rhythm</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-column">
+            <h4>Affiliation</h4>
+            <p style="font-size: 0.88rem; color: var(--text-muted); margin-bottom: 12px;">
+              Affiliated Examination Center for <strong>Prayag Sangeet Samiti, Prayagraj (Allahabad)</strong>.
+            </p>
+            <span style="display: inline-block; padding: 6px 14px; background: rgba(255, 200, 0, 0.12); color: var(--accent-gold); border-radius: var(--radius-full); font-size: 0.78rem; font-weight: 700;">
+              Center Code Verified
+            </span>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; 1999–2026 Swar Sangam Academy, Haridwar. All Rights Reserved.</p>
+          <p>Created with <i class="fas fa-heart text-gold"></i> for Music Excellence</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Floating WhatsApp CTA Button -->
+    <a href="https://wa.me/919876543210?text=Hello%20Swar%20Sangam%20Academy,%20I%20want%20to%20inquire%20about%20music%20classes." target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Chat on WhatsApp">
+      <i class="fab fa-whatsapp"></i>
+      <span class="whatsapp-tooltip">Chat for Admission</span>
+    </a>
+
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

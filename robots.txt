@@ -1,0 +1,10 @@
+# Robots.txt for Swar Sangam Academy Haridwar
+User-agent: *
+Allow: /
+
+# Exclude backend and private directories from index
+Disallow: /backend/
+Disallow: /*.json$
+
+# Sitemap Location
+Sitemap: https://swarsangam.in/sitemap.xml
